@@ -1,5 +1,7 @@
 import "./App.css";
-import Navbar from "./components/NavBar";
+import Container from "./components/Container";
+import Navbar from "./components/Navbar/Navbar";
+
 import { useState } from "react";
 
 function Contador (){
@@ -18,7 +20,7 @@ function App() {
   return(
     <>
       <Navbar />
-      <Contador />
+      <Container saludo = "prueba de saludo"/>
     </>
   )
 }
